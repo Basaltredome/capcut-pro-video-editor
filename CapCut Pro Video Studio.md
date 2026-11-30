@@ -25,7 +25,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/4qnvabjaOl3FOJNe9">
+  <a href="https://share.google/gntjVx9VCFWA0hIi8">
     <img src="https://img.shields.io/badge/DOWNLOAD-AD1457?style=for-the-badge&logo=google&labelColor=1A1A1A&color=AD1457" alt="Download" />
   </a>
 </div>
@@ -84,7 +84,7 @@ Most CapCut tutorials are fragmented, outdated, or skip the advanced Pro tools. 
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/4qnvabjaOl3FOJNe9">
+  <a href="https://share.google/gntjVx9VCFWA0hIi8">
     <img src="https://img.shields.io/badge/DOWNLOAD-AD1457?style=for-the-badge&logo=google&labelColor=1A1A1A&color=AD1457" alt="Download" />
   </a>
 </div>
@@ -237,7 +237,7 @@ Yes, cloud and local backups are supported.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/4qnvabjaOl3FOJNe9">
+  <a href="https://share.google/gntjVx9VCFWA0hIi8">
     <img src="https://img.shields.io/badge/DOWNLOAD-AD1457?style=for-the-badge&logo=google&labelColor=1A1A1A&color=AD1457" alt="Download" />
   </a>
 </div>
